@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="intro">
+    <img src="{{ url_for('static', filename='img/foto_perfil.png') }}" alt="Foto de perfil" class="foto">
+    <h1>Hola, soy <span class="nombre">Andrés García</span></h1>
+    <p class="descripcion">
+        Ingeniero en Sistemas especializado en desarrollo web y soluciones integrales.
+    </p>
+    <div class="botones-inicio">
+        <a href="{{ url_for('proyectos') }}" class="btn">Ver mis proyectos</a>
+        <a href="{{ url_for('static', filename='docs/xdxdxd.docx') }}" class="btn" download>Descargar CV</a>
+    </div>
+</section>
+{% endblock %}

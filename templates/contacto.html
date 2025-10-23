@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="seccion">
+    <h2>Contacto</h2>
+    <p>¿Te interesa trabajar conmigo o conocer más de mis proyectos?</p>
+
+    <form action="https://formspree.io/f/tu-form-id" method="POST" class="form-contacto">
+        <input type="text" name="nombre" placeholder="Tu nombre" required>
+        <input type="email" name="correo" placeholder="Tu correo" required>
+        <textarea name="mensaje" placeholder="Tu mensaje" rows="5" required></textarea>
+        <button type="submit" class="btn">Enviar mensaje</button>
+    </form>
+
+    <div class="redes">
+        <a href="https://github.com/andres" target="_blank">GitHub</a> |
+        <a href="https://linkedin.com/in/andres" target="_blank">LinkedIn</a>
+    </div>
+</section>
+{% endblock %}

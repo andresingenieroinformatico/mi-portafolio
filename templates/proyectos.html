@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="seccion">
+    <h2>Proyectos Destacados</h2>
+    <div class="contenedor-proyectos">
+        {% for proyecto in proyectos %}
+        <div class="proyecto-card">
+            <h3>{{ proyecto.nombre }}</h3>
+            <p>{{ proyecto.descripcion }}</p>
+            <a href="{{ proyecto.link }}" target="_blank" class="btn">Ver en GitHub</a>
+        </div>
+        {% endfor %}
+    </div>
+</section>
+{% endblock %}

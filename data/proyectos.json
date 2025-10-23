@@ -1,0 +1,12 @@
+[
+    {
+        "nombre": "Sistema de transporte con Flask",
+        "descripcion": "Aplicación web con registro, reservas y Twilio para verificación por SMS.",
+        "link": "https://github.com/andres/sistema-transporte"
+    },
+    {
+        "nombre": "Data Warehouse hospitalario",
+        "descripcion": "Modelo analítico para gestionar hospitalizaciones y camas.",
+        "link": "https://github.com/andres/datawarehouse-hospital"
+    }
+]
